@@ -1,5 +1,7 @@
 payload:
 # 代理补充列表
+ - DOMAIN-SUFFIX,opensubtitles.org
+ - DOMAIN-SUFFIX,opensubtitles.com
  - DOMAIN-SUFFIX,nuvio.tv
  - DOMAIN-KEYWORD,opensubtitles
 #- DOMAIN-SUFFIX,sysupgrade.kyarucloud.moe
